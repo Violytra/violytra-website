@@ -1,0 +1,20 @@
+{
+  "format": 1,
+  "product": "violytra-phoenix",
+  "channels": {
+    "stable": {
+      "version": "",
+      "code": 0,
+      "notes": "https://github.com/Violytra/violytra-phoenix/releases",
+      "package_name": "com.violytra.phoenix",
+      "artifacts": {}
+    },
+    "beta": {
+      "version": "",
+      "code": 0,
+      "notes": "https://github.com/Violytra/violytra-phoenix/releases",
+      "package_name": "com.violytra.phoenix",
+      "artifacts": {}
+    }
+  }
+}
